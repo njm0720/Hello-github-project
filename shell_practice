@@ -1,0 +1,12 @@
+Script started on 2025-08-17 01:25:14+02:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="60" LINES="33"]
+[?2004h[0;32m~/my_shell_practice[0m [0;97m$[0m [K[0;32m~/my_shell_practice[0m [0;97m$[0m [K[0;32m~/my_shell_practice[0m [0;97m$[0m pwf[Kd 
+[?2004l/data/data/com.termux/files/home/my_shell_practice
+[?2004h[0;32m~/my_shell_practice[0m [0;97m$[0m ls 
+[?2004l1  file1  file3  [0m[01;34mprojects[0m  shell_practice
+[?2004h[0;32m~/my_shell_practice[0m [0;97m$[0m [K[0;32m~/my_shell_practice[0m [0;97m$[0m [K[0;32m~/my_shell_practice[0m [0;97m$[0m mkdir 
+[?2004lmkdir: missing operand
+Try '/data/data/com.termux/files/usr/bin/mkdir --help' for more information.
+[?2004h[0;32m~/my_shell_practice[0m [0;97m$[0m [K[0;32m~/my_shell_practice[0m [0;97m$[0m [K[0;32m~/my_shell_practice[0m [0;97m$[0m exit 
+[?2004lexit
+
+Script done on 2025-08-17 01:28:09+02:00 [COMMAND_EXIT_CODE="1"]
